@@ -133,6 +133,8 @@ class Tree(Plant):
             super().display()
             print(f" {self.__shade} shade")
 
+    _stats: "Tree.Stats"
+
     def __init__(
         self,
         name: str,

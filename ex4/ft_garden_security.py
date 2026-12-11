@@ -39,10 +39,10 @@ class Plant:
         return self._age
 
     def get_older(self) -> None:
-        self.age += 1
+        self._age += 1
 
     def grow(self) -> None:
-        self.height += 0.8
+        self._height += 0.8
 
 
 if __name__ == "__main__":

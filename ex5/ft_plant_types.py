@@ -68,7 +68,7 @@ class Flower(Plant):
         else:
             print(" Rose is blooming beautifully!")
 
-    def bloom(self):
+    def bloom(self) -> None:
         print("[asking the rose to bloom]")
         self.has_bloom = True
 
@@ -96,7 +96,7 @@ class Tree(Plant):
                 f"and {self.trunk}cm wide."
             )
 
-    def produce_shade(self):
+    def produce_shade(self) -> None:
         print("[asking the oak to produce shade]")
         self.has_shade = True
 
@@ -119,7 +119,7 @@ class Vegetable(Plant):
         print(f" Harvest season: {self.season}")
         print(f" Nutritional value: {self.nutri}")
 
-    def grow(self):
+    def grow(self) -> None:
         days = 20
         print(f"[make tomato grow and age for {days} days]")
         for _ in range(days):
